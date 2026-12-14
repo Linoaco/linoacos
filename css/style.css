@@ -455,7 +455,7 @@ body.nav-open{overflow:hidden}
 /* ---------- Footer ---------- */
 .footer{background:var(--navy-950);color:#94a8c0;position:relative;overflow:hidden}
 .footer__arc{position:absolute;left:-200px;bottom:-300px;width:700px;opacity:.07;pointer-events:none}
-.footer__top{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:48px;padding:80px 0 56px;position:relative}
+.footer__top{display:grid;grid-template-columns:1.35fr 1fr .85fr 1fr 1.3fr;gap:40px;padding:80px 0 56px;position:relative}
 .footer__brand img{height:52px;width:auto;margin-bottom:22px}
 .footer__brand p{font-size:.92rem;max-width:34ch}
 .footer h4{color:#fff;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;margin-bottom:20px}
@@ -468,11 +468,16 @@ body.nav-open{overflow:hidden}
 .social a{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.08);color:#cfe0f2;transition:background .25s,transform .25s,color .25s}
 .social a:hover{background:var(--blue-600);color:#fff;transform:translateY(-3px)}
 .social svg{width:18px;height:18px}
-.footer__bottom{border-top:1px solid rgba(255,255,255,.08);padding:24px 0;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:.84rem;position:relative}
+.footer__bottom{border-top:1px solid rgba(255,255,255,.08);padding:24px 0;font-size:.84rem;line-height:1.9;position:relative}
+.footer__credit{color:#94a8c0;opacity:.85}
+.footer__credit:hover{color:#fff;opacity:1}
+.footer__btn{background:none;border:0;padding:0;color:inherit;cursor:pointer;font:inherit;text-align:left}
+.footer__btn:hover{color:#fff}
 .footer__legal{display:flex;gap:22px;flex-wrap:wrap}
 .footer__legal button{background:none;border:0;padding:0;color:inherit;cursor:pointer;font-size:inherit}
 .footer__legal button:hover{color:#fff}
-@media (max-width:960px){.footer__top{grid-template-columns:1fr 1fr}}
+@media (max-width:1100px){.footer__top{grid-template-columns:1fr 1fr 1fr}.footer__brand{grid-column:1/-1}}
+@media (max-width:760px){.footer__top{grid-template-columns:1fr 1fr}}
 @media (max-width:560px){.footer__top{grid-template-columns:1fr}}
 
 /* ---------- WhatsApp flutuante ---------- */

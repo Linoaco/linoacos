@@ -19,6 +19,7 @@
 
   /* ---------- Fallback de imagens externas ---------- */
   function markBroken(img) {
+    if (!img.getAttribute('src') || img.closest('.lightbox')) return;
     img.classList.add('is-broken');
     if (img.parentElement) img.parentElement.classList.add('img-fallback');
   }

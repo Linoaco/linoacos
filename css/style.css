@@ -468,7 +468,7 @@ body.nav-open{overflow:hidden}
 .social a{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.08);color:#cfe0f2;transition:background .25s,transform .25s,color .25s}
 .social a:hover{background:var(--blue-600);color:#fff;transform:translateY(-3px)}
 .social svg{width:18px;height:18px}
-.footer__bottom{border-top:1px solid rgba(255,255,255,.08);padding:24px 0;font-size:.84rem;line-height:1.9;position:relative}
+.footer__bottom{border-top:1px solid rgba(255,255,255,.08);padding:24px 0;font-size:.84rem;line-height:1.9;position:relative;text-align:center}
 .footer__credit{color:#94a8c0;opacity:.85}
 .footer__credit:hover{color:#fff;opacity:1}
 .footer__btn{background:none;border:0;padding:0;color:inherit;cursor:pointer;font:inherit;text-align:left}
@@ -547,6 +547,7 @@ body.nav-open{overflow:hidden}
 
 /* ---------- Fallback quando uma imagem externa não carrega ---------- */
 .img-fallback{background:var(--grad-brand)!important;position:relative}
+.lightbox.img-fallback{position:fixed;background:rgba(4,12,24,.92)!important}
 .img-fallback > img.is-broken{opacity:0!important}
 .img-fallback::after{content:"";position:absolute;inset:0;background:url("../img/logo-simbolo-branco.png") center/72px no-repeat;opacity:.35;pointer-events:none}
 
